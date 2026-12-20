@@ -1,0 +1,160 @@
+12-20 04:59:02.198  2365  2365 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-20 04:59:02.202  2365  2365 I AndroidRuntime: Using default boot image
+12-20 04:59:02.202  2365  2365 I AndroidRuntime: Leaving lock profiling enabled
+12-20 04:59:02.290  2365  2365 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-20 04:59:02.956  2383  2403 I TestRunner: run started: 3 tests
+12-20 04:59:02.957  2383  2403 I TestRunner: started: seesPeople(com.thisara.arduel.DeviceTest)
+12-20 04:59:05.863  2383  2403 I ARDUEL  : person_near tries=1 ms=260 head=-0.063015215,-0.27663 torso=0.2913458 head zone=HEAD centre=BODY
+12-20 04:59:06.069  2383  2403 I ARDUEL  : person_far tries=2 ms=200 head=-0.019178791,-0.091683745 torso=0.09655158 head zone=HEAD centre=BODY
+12-20 04:59:06.084  2383  2403 I TestRunner: finished: seesPeople(com.thisara.arduel.DeviceTest)
+12-20 04:59:06.826  2383  2403 I TestRunner: started: practice(com.thisara.arduel.DeviceTest)
+12-20 04:59:10.843  2383  2383 D CameraX : QuirkSettings from app metadata: null
+12-20 04:59:10.844  2383  2383 D CameraX : QuirkSettings by default: QuirkSettings{enabledWhenDeviceHasQuirk=true, forceEnabledQuirks=[], forceDisabledQuirks=[]}
+12-20 04:59:11.139  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:11.139  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:11.142  2383  2550 W CameraX : Retry init. Start time 49944 current time 50234
+12-20 04:59:11.142  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:11.142  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:11.142  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:11.142  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:11.142  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:11.142  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:11.142  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:11.142  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:11.142  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:11.142  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:11.142  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:11.806  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:11.806  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:11.808  2383  2550 W CameraX : Retry init. Start time 49944 current time 50900
+12-20 04:59:11.808  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:11.808  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:11.808  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:11.808  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:11.808  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:11.808  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:11.808  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:11.808  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:11.808  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:11.808  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:11.808  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:12.455  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:12.455  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:12.480  2383  2550 W CameraX : Retry init. Start time 49944 current time 51549
+12-20 04:59:12.480  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:12.480  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:12.480  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:12.480  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:12.480  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:12.480  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:12.480  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:12.480  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:12.480  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:12.480  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:12.480  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:13.039  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:13.039  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:13.040  2383  2550 W CameraX : Retry init. Start time 49944 current time 52133
+12-20 04:59:13.040  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:13.040  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:13.040  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:13.040  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:13.040  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:13.040  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:13.040  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:13.040  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:13.040  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:13.040  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:13.040  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:13.572  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:13.572  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:13.578  2383  2550 W CameraX : Retry init. Start time 49944 current time 52670
+12-20 04:59:13.578  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:13.578  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:13.578  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:13.578  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:13.578  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:13.578  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:13.578  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:13.578  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:13.578  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:13.578  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:13.578  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:14.101  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:14.101  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:14.111  2383  2550 W CameraX : Retry init. Start time 49944 current time 53202
+12-20 04:59:14.111  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:14.111  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:14.111  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:14.111  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:14.111  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:14.111  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:14.111  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:14.111  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:14.111  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:14.111  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:14.111  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:14.678  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:14.678  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:14.680  2383  2550 W CameraX : Retry init. Start time 49944 current time 53773
+12-20 04:59:14.680  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:14.680  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:14.680  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:14.680  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:14.680  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:14.680  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:14.680  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:14.680  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:14.680  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:14.680  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:14.680  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:15.202  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:15.202  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:15.210  2383  2550 W CameraX : Retry init. Start time 49944 current time 54300
+12-20 04:59:15.210  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:15.210  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:15.210  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:15.210  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:15.210  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:15.210  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:15.210  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:15.210  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:15.210  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:15.210  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:15.210  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:15.727  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:15.727  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:15.753  2383  2550 W CameraX : Retry init. Start time 49944 current time 54823
+12-20 04:59:15.753  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:15.753  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:15.753  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:15.753  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:15.753  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:15.753  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:15.753  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:15.753  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:15.753  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:15.753  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:15.753  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:16.274  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:16.274  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:16.276  2383  2550 W CameraX : Retry init. Start time 49944 current time 55368
+12-20 04:59:16.276  2383  2550 W CameraX : androidx.camera.core.impl.CameraValidator$CameraIdListIncorrectException: Expected camera missing from device.
+12-20 04:59:16.276  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:142)
+12-20 04:59:16.276  2383  2550 W CameraX : 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:16.276  2383  2550 W CameraX : 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:16.276  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-20 04:59:16.276  2383  2550 W CameraX : 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-20 04:59:16.276  2383  2550 W CameraX : 	at java.lang.Thread.run(Thread.java:1012)
+12-20 04:59:16.276  2383  2550 W CameraX : Caused by: java.lang.IllegalArgumentException: No available camera can be found
+12-20 04:59:16.276  2383  2550 W CameraX : 	at androidx.camera.core.CameraSelector.select(CameraSelector.java:107)
+12-20 04:59:16.276  2383  2550 W CameraX : 	at androidx.camera.core.impl.CameraValidator.validateCameras(CameraValidator.java:123)
+12-20 04:59:16.276  2383  2550 W CameraX : 	... 5 more
+12-20 04:59:16.814  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX.lambda$initAndRetryRecursively$2$androidx-camera-core-CameraX(CameraX.java:393)
+12-20 04:59:16.814  2383  2550 W CameraValidator: 	at androidx.camera.core.CameraX$$ExternalSyntheticLambda2.run(D8$$SyntheticClass:0)
+12-20 04:59:16.815  2383  2550 E CameraX : The device might underreport the amount of the cameras. Finish the initialize task since we are already reaching the maximum number of retries.
+12-20 04:59:27.726  2383  2403 I TestRunner: finished: practice(com.thisara.arduel.DeviceTest)
+12-20 04:59:28.269  2383  2403 I TestRunner: started: duelOverNetwork(com.thisara.arduel.DeviceTest)
+12-20 04:59:50.033  2383  2403 I TestRunner: finished: duelOverNetwork(com.thisara.arduel.DeviceTest)
+12-20 04:59:50.818  2383  2403 I TestRunner: run finished: 3 tests, 0 failed, 0 ignored
+12-20 04:59:50.962  2365  2365 I AndroidRuntime: VM exiting with result code 0.
