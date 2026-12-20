@@ -25,16 +25,19 @@ import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.*
-import androidx.compose.ui.draw.alpha
+import androidx.compose.ui.focus.*
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.platform.LocalFocusManager
 import androidx.compose.ui.platform.LocalSoftwareKeyboardController
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.*
+import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.text.input.KeyboardType
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.*
@@ -95,7 +98,11 @@ class MainActivity : ComponentActivity() {
 
     override fun onWindowFocusChanged(has: Boolean) {
         super.onWindowFocusChanged(has)
-        if (has) WindowCompat.getInsetsController(window, window.decorView).run {
+        if (has) fullScreen()
+    }
+
+    private fun fullScreen() {
+        WindowCompat.getInsetsController(window, window.decorView).run {
             systemBarsBehavior = WindowInsetsControllerCompat.BEHAVIOR_SHOW_TRANSIENT_BARS_BY_SWIPE
             hide(WindowInsetsCompat.Type.systemBars())
         }
@@ -195,7 +202,7 @@ class MainActivity : ComponentActivity() {
             val d = Dummy(clock) { r -> ui.post { match?.receive(r) } }; dummy = d
             Match(clock, { d.receive(it) }, show)
         } else Match(clock, { link?.send(it) }, show)
-        screen = Screen.GAME
+        screen = Screen.GAME; fullScreen()
         ui.removeCallbacks(ticker); ui.post(ticker)
     }
 
@@ -299,7 +306,9 @@ class MainActivity : ComponentActivity() {
     @Composable private fun Notice() { notice?.let { Text(it, color = hot, fontSize = 15.sp, lineHeight = 20.sp) } }
 
     @Composable private fun Home(onName: (String) -> Unit) {
-        Row(Modifier.fillMaxSize().safeDrawingPadding()) {
+        val start = remember { FocusRequester() }; val focus = LocalFocusManager.current
+        LaunchedEffect(Unit) { start.requestFocus() }      // keeps the keyboard closed until the name is tapped
+        Row(Modifier.fillMaxSize().focusRequester(start).focusable().safeDrawingPadding()) {
             Box(Modifier.weight(1.1f).fillMaxHeight()) {
                 Image(painterResource(R.drawable.gun_09), null, Modifier.fillMaxHeight().align(Alignment.CenterEnd).padding(top = 60.dp), contentScale = ContentScale.Fit)
                 Column(Modifier.padding(start = 32.dp, top = 28.dp)) {
@@ -308,7 +317,8 @@ class MainActivity : ComponentActivity() {
                 }
             }
             Column(Modifier.weight(1f).fillMaxHeight().verticalScroll(rememberScrollState()).padding(horizontal = 32.dp, vertical = 20.dp), Arrangement.spacedBy(12.dp, Alignment.CenterVertically)) {
-                OutlinedTextField(name, onName, Modifier.fillMaxWidth(), label = { Text("Your name") }, singleLine = true, shape = RoundedCornerShape(10.dp))
+                OutlinedTextField(name, onName, Modifier.fillMaxWidth(), label = { Text("Your name") }, singleLine = true,
+                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done), keyboardActions = KeyboardActions { focus.clearFocus() }, shape = RoundedCornerShape(10.dp))
                 Big("Create game") { hostGame() }
                 Big("Join game") { joinGame() }
                 Big("Practice alone", main = false) { withCamera { drop(); startGame(null) } }

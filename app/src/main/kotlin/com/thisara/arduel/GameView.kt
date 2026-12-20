@@ -134,7 +134,7 @@ class GameView(context: Context) : View(context) {
         }
         val b = gun[i] ?: return
         val s = height * 1.02f / SIDE                       // SIDE px of render = about one screen height
-        val ox = width * .70f - 460 * s; val oy = height * .43f
+        val ox = width * .635f - 460 * s; val oy = height * .43f
         val sway = sin(t / 900f) * 2.2f * dp; val bob = sin(t / 640f) * 1.6f * dp
         val mx = ox + MUZZLE_X * s + sway; val my = oy + MUZZLE_Y * s + bob
         if (since < 55 && m.ammo < Match.MAG) flash(c, mx, my, s, since)
