@@ -310,7 +310,7 @@ class MainActivity : ComponentActivity() {
         LaunchedEffect(Unit) { start.requestFocus() }      // keeps the keyboard closed until the name is tapped
         Row(Modifier.fillMaxSize().focusRequester(start).focusable().safeDrawingPadding()) {
             Box(Modifier.weight(1.1f).fillMaxHeight()) {
-                Image(painterResource(R.drawable.gun_09), null, Modifier.fillMaxHeight().align(Alignment.CenterEnd).padding(top = 60.dp), contentScale = ContentScale.Fit)
+                Image(painterResource(R.drawable.gun_09), null, Modifier.fillMaxHeight().align(Alignment.CenterEnd).padding(top = 124.dp, bottom = 12.dp), contentScale = ContentScale.Fit)
                 Column(Modifier.padding(start = 32.dp, top = 28.dp)) {
                     Text("AR Duel", fontFamily = face, fontSize = 60.sp, lineHeight = 62.sp)
                     Text("Two phones. One real place.", color = dim, fontSize = 17.sp)
